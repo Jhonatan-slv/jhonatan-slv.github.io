@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#141b33"/>
+  <text x="236" y="330" text-anchor="middle" font-family="Inter,'Segoe UI',Arial,sans-serif" font-weight="800" font-size="220" letter-spacing="-12" fill="#f3f6fd">JC</text>
+  <rect x="368" y="282" width="52" height="52" rx="8" fill="#c5f532"/>
+</svg>

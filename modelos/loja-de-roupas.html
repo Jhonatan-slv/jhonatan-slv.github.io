@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sua Loja – prévia de site</title>
+<style>
+:root { --c1:#2b2d42; --c2:#ef8354; --bg:#f8f6f4; --tx:#1f2328; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--tx); background:var(--bg); line-height:1.55; }
+.aviso { background:#111; color:#fff; font-size:13px; text-align:center; padding:8px 12px; }
+header { position:sticky; top:0; z-index:5; background:rgba(255,255,255,.92); backdrop-filter:blur(8px); border-bottom:1px solid #0001; }
+.nav { max-width:1080px; margin:auto; display:flex; align-items:center; justify-content:space-between; padding:12px 20px; gap:12px; }
+.logo { font-weight:800; font-size:18px; color:var(--c1); display:flex; align-items:center; gap:8px; }
+.logo span.ic { font-size:24px; }
+.nav a.btn { padding:9px 16px; font-size:14px; }
+.hero { background:linear-gradient(135deg,var(--c1),var(--c2)); color:#fff; padding:72px 20px 84px; text-align:center; }
+.hero .big { font-size:64px; }
+.hero h1 { font-size:clamp(28px,5vw,46px); line-height:1.15; margin:10px auto 14px; max-width:760px; }
+.hero p { font-size:18px; opacity:.93; max-width:620px; margin:0 auto 26px; }
+.nota { display:inline-block; background:#ffffff26; border:1px solid #ffffff55; border-radius:999px; padding:6px 14px; font-size:14px; margin-bottom:22px; }
+.btn { display:inline-block; background:#25D366; color:#fff; text-decoration:none; font-weight:700; border-radius:999px; padding:14px 26px; }
+.btn.sec { background:#fff; color:var(--c1); margin-left:8px; }
+section { max-width:1080px; margin:auto; padding:56px 20px; }
+h2 { font-size:28px; margin-bottom:8px; color:var(--c1); }
+.sub { color:#57606a; margin-bottom:28px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+.card { background:#fff; border-radius:16px; padding:22px; box-shadow:0 2px 10px #0000000f; }
+.card .ic { font-size:32px; }
+.card h3 { margin:8px 0 6px; font-size:18px; }
+.card p { color:#57606a; font-size:15px; }
+.preco { margin-top:10px; font-weight:700; color:var(--c1); }
+.faixa { background:#fff; }
+.info { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; }
+.info table { width:100%; border-collapse:collapse; font-size:15px; }
+.info td { padding:7px 0; border-bottom:1px solid #0000000d; }
+.info td:last-child { text-align:right; font-weight:600; }
+.mapa { width:100%; height:280px; border:0; border-radius:16px; }
+.cta { background:linear-gradient(135deg,var(--c2),var(--c1)); color:#fff; text-align:center; border-radius:24px; padding:44px 20px; }
+.cta h2 { color:#fff; }
+footer { text-align:center; color:#57606a; font-size:13px; padding:30px 20px 90px; }
+.zap { position:fixed; right:18px; bottom:18px; width:60px; height:60px; border-radius:50%; background:#25D366; color:#fff; display:flex; align-items:center; justify-content:center; font-size:30px; text-decoration:none; box-shadow:0 6px 18px #0004; }
+@media (max-width:560px) { .btn.sec { margin:10px 0 0; } .nav a.btn { display:none; } }
+</style>
+</head>
+<body>
+<div class="aviso">Modelo de demonstração · <a href="../index.html#modelos" style="color:#fff">voltar ao catálogo</a> · <a href="https://wa.me/5511934674492?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20de%20loja%20de%20roupas%20e%20quero%20um%20assim%20para%20o%20meu%20com%C3%A9rcio." style="color:#7CFFA9;font-weight:700">Quero um site assim</a></div>
+<header><div class="nav"><div class="logo"><span class="ic">👗</span>Sua Loja</div><a class="btn" href="https://wa.me/5511934674492?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20de%20loja%20de%20roupas%20e%20quero%20um%20assim%20para%20o%20meu%20com%C3%A9rcio.">Comprar</a></div></header>
+
+<div class="hero">
+  <div class="big">👗</div>
+  <h1>Moda para todos os estilos, com preço que cabe no bolso</h1>
+  <p>Novidades toda semana. Veja as peças e reserve pelo WhatsApp.</p>
+  <div class="nota">★ Suas avaliações do Google aparecem aqui</div><br>
+  <a class="btn" href="https://wa.me/5511934674492?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20de%20loja%20de%20roupas%20e%20quero%20um%20assim%20para%20o%20meu%20com%C3%A9rcio.">Ver novidades no WhatsApp</a><a class="btn sec" href="#contato">Como chegar</a>
+</div>
+
+<section>
+  <h2>Coleções</h2>
+  <p class="sub">Navegue pelas categorias</p>
+  <div class="grid"><div class="card"><div class="ic">👚</div><h3>Feminino</h3><p>Blusas, vestidos, calças e saias.</p><div class="preco">a partir de R$ 39</div></div><div class="card"><div class="ic">👕</div><h3>Masculino</h3><p>Camisetas, bermudas e jaquetas.</p><div class="preco">a partir de R$ 35</div></div><div class="card"><div class="ic">🧸</div><h3>Infantil</h3><p>Conforto para os pequenos.</p><div class="preco">a partir de R$ 29</div></div><div class="card"><div class="ic">👟</div><h3>Acessórios</h3><p>Bolsas, cintos e calçados.</p><div class="preco">a partir de R$ 25</div></div></div>
+</section>
+
+<div class="faixa"><section>
+  <h2>Por que escolher a gente</h2>
+  <p class="sub">O que os clientes mais elogiam nas avaliações</p>
+  <div class="grid"><div class="card"><div class="ic">🆕</div><h3>Novidades semanais</h3><p>Chegam peças novas toda semana.</p></div><div class="card"><div class="ic">🔄</div><h3>Troca fácil</h3><p>Até 7 dias com etiqueta.</p></div><div class="card"><div class="ic">💳</div><h3>Parcelamos</h3><p>Em até 3x no cartão.</p></div></div>
+</section></div>
+
+<section id="contato">
+  <h2>Horário e localização</h2>
+  <p class="sub">Rua Exemplo, 123 – Centro, Juquitiba – SP</p>
+  <div class="info">
+    <div class="card"><table><tr><td>Segunda a sexta</td><td>9h às 18h</td></tr><tr><td>Sábado</td><td>9h às 16h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table><p style="margin-top:14px">📞 <a href="#">(11) 90000-0000</a></p></div>
+    <iframe class="mapa" loading="lazy" src="https://maps.google.com/maps?q=Juquitiba+SP&output=embed"></iframe>
+  </div>
+</section>
+
+<section><div class="cta">
+  <h2>Gostou de alguma peça?</h2>
+  <p style="margin:8px 0 22px;opacity:.92">Mande a foto no WhatsApp e reserve o seu tamanho.</p>
+  <a class="btn" href="https://wa.me/5511934674492?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20de%20loja%20de%20roupas%20e%20quero%20um%20assim%20para%20o%20meu%20com%C3%A9rcio.">Ver novidades no WhatsApp</a>
+</div></section>
+
+<footer>© Sua Loja · Juquitiba – SP</footer>
+<a class="zap" href="https://wa.me/5511934674492?text=Ol%C3%A1%21%20Vi%20o%20modelo%20de%20site%20de%20loja%20de%20roupas%20e%20quero%20um%20assim%20para%20o%20meu%20com%C3%A9rcio." aria-label="Falar com a gente">💬</a>
+</body>
+</html>
